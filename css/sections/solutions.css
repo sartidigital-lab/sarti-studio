@@ -1,0 +1,98 @@
+/* sarti-studio/css/sections/solutions.css */
+
+@layer sections {
+  .solutions {
+    background-color: var(--color-bg-secondary);
+    position: relative;
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  /* Orbs decorativos de neon de fundo */
+  .solutions .glow-orb--primary {
+    top: 10%;
+    left: -10%;
+  }
+
+  .solutions .glow-orb--secondary {
+    bottom: 10%;
+    right: -10%;
+  }
+
+  .solutions__header {
+    text-align: center;
+    max-width: 800px;
+    margin-inline: auto;
+    margin-bottom: var(--space-lg);
+    position: relative;
+    z-index: 2;
+  }
+
+  .solutions__title {
+    margin-bottom: 1rem;
+  }
+
+  .solutions__subtitle {
+    font-size: var(--fs-body);
+    color: var(--color-text-secondary);
+  }
+
+  .solutions__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-md);
+    position: relative;
+    z-index: 2;
+  }
+
+  /* Soluções especiais de cards */
+  .card--solution {
+    display: flex;
+    flex-direction: column;
+    padding: var(--space-md);
+    background: rgba(8, 12, 20, 0.6); /* Fundo um pouco mais escuro para contraste */
+  }
+
+  /* Listagem de benefícios dentro do card */
+  .card__features {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-bottom: 2rem;
+    padding-left: 0;
+  }
+
+  .card__feature-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.5rem;
+    font-size: var(--fs-small);
+    color: var(--color-text-secondary);
+  }
+
+  .card__feature-item svg {
+    width: 18px;
+    height: 18px;
+    color: var(--color-primary);
+    flex-shrink: 0;
+    margin-top: 0.15rem;
+  }
+
+  .card--solution .btn {
+    width: 100%;
+    margin-top: auto;
+  }
+
+  /* Breakpoints */
+  @media (min-width: 768px) {
+    .solutions__grid {
+      grid-template-columns: repeat(2, 1fr);
+      gap: var(--space-md);
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .solutions__grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+}

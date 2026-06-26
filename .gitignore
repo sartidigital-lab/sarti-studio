@@ -1,0 +1,10 @@
+# Sarti Studio — .gitignore
+
+# Ignorar diretórios e logs do agente autônomo
+.planning/
+.gemini/
+
+# Logs e arquivos de sistema
+*.log
+.DS_Store
+Thumbs.db

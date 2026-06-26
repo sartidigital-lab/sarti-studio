@@ -14,22 +14,22 @@ A landing page deve converter visitantes em leads via WhatsApp, comunicando de f
 
 <!-- Shipped and confirmed valuable. -->
 
-(None yet — ship to validate)
+- [x] Hero Section com headline focada em benefício, subtítulo explicativo e CTA para WhatsApp (Fase 1)
+- [x] Seção "A Dor do Cliente" — agitação do problema com linguagem de identificação (Fase 1)
+- [x] Seção "Nossas Soluções" — 3 pilares (Aplicativos, Automações, Agentes de IA) com benefício real (Fase 1)
+- [x] Seção "Por que a Sarti Studio?" — diferenciais vs. fazer sozinho ou contratar agência grande (Fase 1)
+- [x] Seção FAQ — 4-5 perguntas frequentes sobre IA e tecnologia para pequenos negócios (Fase 1)
+- [x] Rodapé com CTA final persuasivo para WhatsApp (Fase 1)
+- [x] Identidade visual completa (paleta de cores, tipografia, logo placeholder) (Fase 1)
+- [x] Design responsivo (mobile-first) (Fase 1)
+- [x] SEO on-page (meta tags, semântica HTML5, heading hierarchy) (Fase 1)
+- [x] Animações e micro-interações premium (Fase 1)
 
 ### Active
 
 <!-- Current scope. Building toward these. -->
 
-- [ ] Hero Section com headline focada em benefício, subtítulo explicativo e CTA para WhatsApp
-- [ ] Seção "A Dor do Cliente" — agitação do problema com linguagem de identificação
-- [ ] Seção "Nossas Soluções" — 3 pilares (Aplicativos, Automações, Agentes de IA) com benefício real
-- [ ] Seção "Por que a Sarti Studio?" — diferenciais vs. fazer sozinho ou contratar agência grande
-- [ ] Seção FAQ — 4-5 perguntas frequentes sobre IA e tecnologia para pequenos negócios
-- [ ] Rodapé com CTA final persuasivo para WhatsApp
-- [ ] Identidade visual completa (paleta de cores, tipografia, logo placeholder)
-- [ ] Design responsivo (mobile-first)
-- [ ] SEO on-page (meta tags, semântica HTML5, heading hierarchy)
-- [ ] Animações e micro-interações premium
+(Todos os requisitos iniciais foram validados e concluídos)
 
 ### Out of Scope
 

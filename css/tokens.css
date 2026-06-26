@@ -1,0 +1,73 @@
+/* sarti-studio/css/tokens.css */
+
+:root {
+  /* Cores - Paleta Premium Dark/Glassmorphic */
+  --color-bg-primary: #080c14;      /* Obsidian/Preto profundo */
+  --color-bg-secondary: #0e1626;    /* Slate Dark para seções/cards */
+  --color-bg-card: rgba(14, 22, 38, 0.6); /* Glassmorphism background */
+  
+  --color-border: rgba(255, 255, 255, 0.08);
+  --color-border-hover: rgba(255, 255, 255, 0.16);
+
+  /* Tons de Texto */
+  --color-text-primary: #f8fafc;    /* Quase branco */
+  --color-text-secondary: #94a3b8;  /* Cinza azulado suave */
+  --color-text-muted: #64748b;      /* Cinza escuro */
+
+  /* Cores de Destaque */
+  --color-primary: #00f5ff;         /* Cyan elétrico/neon */
+  --color-primary-rgb: 0, 245, 255;
+  --color-secondary: #8b5cf6;       /* Violeta vibrante */
+  --color-accent: #25d366;          /* Verde WhatsApp original */
+  --color-accent-hover: #20ba5a;
+
+  /* Gradientes */
+  --gradient-brand: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+  --gradient-dark: linear-gradient(180deg, var(--color-bg-primary) 0%, var(--color-bg-secondary) 100%);
+  --gradient-glass: linear-gradient(135deg, rgba(255, 255, 255, 0.03) 0%, rgba(255, 255, 255, 0.01) 100%);
+
+  /* Fontes e Tipografia (Google Fonts) */
+  --font-heading: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+
+  /* Escala de Fontes Fluidas (Utopia.fyi) */
+  --fs-hero: clamp(2.5rem, 5vw + 1rem, 4.25rem);
+  --fs-h2: clamp(1.85rem, 3.5vw + 0.5rem, 2.75rem);
+  --fs-h3: clamp(1.35rem, 2vw + 0.5rem, 1.85rem);
+  --fs-body: clamp(1rem, 0.8vw + 0.6rem, 1.125rem);
+  --fs-small: clamp(0.875rem, 0.5vw + 0.5rem, 1rem);
+  --fs-xs: clamp(0.75rem, 0.3vw + 0.5rem, 0.875rem);
+
+  /* Alturas de Linha */
+  --lh-heading: 1.2;
+  --lh-body: 1.6;
+
+  /* Espaçamento Fluido */
+  --space-xs: clamp(0.5rem, 1vw, 0.75rem);
+  --space-sm: clamp(0.75rem, 1.5vw, 1.25rem);
+  --space-md: clamp(1.25rem, 2.5vw, 2rem);
+  --space-lg: clamp(2rem, 4vw, 3.5rem);
+  --space-xl: clamp(3.5rem, 7vw, 6rem);
+
+  /* Efeitos e Bordas */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-full: 9999px;
+
+  /* Sombras */
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.2);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 16px 48px rgba(0, 0, 0, 0.4);
+  --shadow-primary: 0 0 20px rgba(var(--color-primary-rgb), 0.3);
+  --shadow-glass: inset 0 1px 1px rgba(255, 255, 255, 0.05);
+
+  /* Transições */
+  --transition-fast: 0.15s ease;
+  --transition-base: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Layout */
+  --container-max-width: 1200px;
+  --header-height: 80px;
+}

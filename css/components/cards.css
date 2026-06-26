@@ -1,0 +1,137 @@
+/* sarti-studio/css/components/cards.css */
+
+@layer components {
+  .card {
+    background: var(--color-bg-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: var(--space-md);
+    box-shadow: var(--shadow-md), var(--shadow-glass);
+    transition: transform var(--transition-base), border-color var(--transition-base), box-shadow var(--transition-base);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+  }
+
+  /* Efeito de brilho de borda no hover (Glow) */
+  .card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    border-radius: inherit;
+    background: linear-gradient(135deg, rgba(var(--color-primary-rgb), 0.15) 0%, transparent 100%);
+    opacity: 0;
+    transition: opacity var(--transition-base);
+    pointer-events: none;
+    z-index: 1;
+  }
+
+  .card:hover {
+    transform: translateY(-6px);
+    border-color: var(--color-border-hover);
+    box-shadow: var(--shadow-lg), 0 10px 30px rgba(var(--color-primary-rgb), 0.05);
+  }
+
+  .card:hover::before {
+    opacity: 1;
+  }
+
+  /* Conteúdo interno do card precisa ficar acima do ::before */
+  .card > * {
+    position: relative;
+    z-index: 2;
+  }
+
+  /* Ícone do Card */
+  .card__icon {
+    width: 56px;
+    height: 56px;
+    border-radius: var(--radius-md);
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid var(--color-border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-primary);
+    margin-bottom: 1.5rem;
+    transition: background-color var(--transition-base), color var(--transition-base), transform var(--transition-base);
+  }
+
+  .card__icon svg {
+    width: 28px;
+    height: 28px;
+    stroke-width: 2px;
+  }
+
+  .card:hover .card__icon {
+    background: var(--gradient-brand);
+    color: #ffffff;
+    transform: scale(1.05);
+    border-color: transparent;
+  }
+
+  /* Elementos de Texto */
+  .card__title {
+    margin-bottom: 0.75rem;
+    font-size: var(--fs-h3);
+    color: var(--color-text-primary);
+  }
+
+  .card__subtitle {
+    font-size: var(--fs-small);
+    color: var(--color-primary);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 0.5rem;
+  }
+
+  .card__text {
+    color: var(--color-text-secondary);
+    font-size: var(--fs-small);
+    line-height: var(--lh-body);
+    flex-grow: 1;
+    margin-bottom: 1.5rem;
+  }
+
+  /* Badge opcional */
+  .card__badge {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background: rgba(37, 211, 102, 0.1);
+    color: var(--color-accent);
+    padding: 0.25rem 0.75rem;
+    border-radius: var(--radius-full);
+    font-size: var(--fs-xs);
+    font-weight: 600;
+    border: 1px solid rgba(37, 211, 102, 0.2);
+  }
+
+  /* Rodapé do card (geralmente contendo CTA secundário ou link) */
+  .card__footer {
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+    font-size: var(--fs-small);
+    font-weight: 600;
+    color: var(--color-primary);
+    transition: gap var(--transition-fast);
+  }
+
+  .card__footer svg {
+    margin-left: 0.25rem;
+    width: 16px;
+    height: 16px;
+    transition: transform var(--transition-fast);
+  }
+
+  .card:hover .card__footer svg {
+    transform: translateX(4px);
+  }
+}

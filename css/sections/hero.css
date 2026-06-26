@@ -1,0 +1,256 @@
+/* sarti-studio/css/sections/hero.css */
+
+@layer sections {
+  /* Header Nav */
+  .header {
+    height: var(--header-height);
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid var(--color-border);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    background-color: rgba(8, 12, 20, 0.7);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+
+  .header__container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: min(100% - 2.5rem, var(--container-max-width));
+    margin-inline: auto;
+  }
+
+  .logo {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--color-text-primary);
+  }
+
+  .logo__icon {
+    width: 24px;
+    height: 24px;
+    background: var(--gradient-brand);
+    border-radius: 6px;
+    display: block;
+  }
+
+  /* Hero Main */
+  .hero {
+    position: relative;
+    padding-top: calc(var(--space-lg) + 1.5rem);
+    padding-bottom: var(--space-lg);
+    overflow: hidden;
+  }
+
+  .hero__container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-lg);
+    align-items: center;
+  }
+
+  .hero__content {
+    display: flex;
+    flex-direction: flex-start;
+    flex-direction: column;
+    text-align: left;
+  }
+
+  .hero__badge {
+    background: rgba(var(--color-primary-rgb), 0.08);
+    border: 1px solid rgba(var(--color-primary-rgb), 0.2);
+    border-radius: var(--radius-full);
+    padding: 0.35rem 1rem;
+    width: fit-content;
+    font-size: var(--fs-xs);
+    font-weight: 600;
+    color: var(--color-primary);
+    margin-bottom: 1.25rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .hero__badge span {
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    background-color: var(--color-primary);
+    border-radius: var(--radius-full);
+    box-shadow: 0 0 8px var(--color-primary);
+  }
+
+  .hero__title {
+    margin-bottom: 1.5rem;
+  }
+
+  .hero__description {
+    font-size: var(--fs-body);
+    color: var(--color-text-secondary);
+    margin-bottom: 2rem;
+    max-width: 580px;
+  }
+
+  .hero__ctas {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .hero__footer-text {
+    font-size: var(--fs-xs);
+    color: var(--color-text-muted);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  /* Lado Gráfico do Hero (Mockup Interativo) */
+  .hero__graphic {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .hero__visual-container {
+    width: min(100%, 460px);
+    aspect-ratio: 1;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  /* Ilustração mockup UI com glassmorphism */
+  .hero__mockup-dashboard {
+    position: absolute;
+    width: 80%;
+    height: 65%;
+    background: rgba(14, 22, 38, 0.4);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-lg), var(--shadow-glass);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    padding: 1.25rem;
+    z-index: 10;
+    transform: rotate(-3deg) translateY(-20px);
+  }
+
+  .hero__mockup-chat {
+    position: absolute;
+    width: 60%;
+    height: 48%;
+    background: rgba(14, 22, 38, 0.7);
+    border: 1px solid rgba(var(--color-primary-rgb), 0.2);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-lg), 0 0 30px rgba(var(--color-primary-rgb), 0.05);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    padding: 1rem;
+    z-index: 15;
+    bottom: 5%;
+    right: 5%;
+    transform: rotate(2deg);
+  }
+
+  /* Linhas e elementos decorativos de UI */
+  .mockup-header {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    margin-bottom: 1rem;
+  }
+
+  .mockup-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: var(--radius-full);
+    background-color: var(--color-text-muted);
+  }
+
+  .mockup-dot:nth-child(1) { background-color: #ef4444; }
+  .mockup-dot:nth-child(2) { background-color: #eab308; }
+  .mockup-dot:nth-child(3) { background-color: #22c55e; }
+
+  .mockup-title {
+    height: 10px;
+    width: 40%;
+    background-color: var(--color-border-hover);
+    border-radius: 4px;
+    margin-left: 0.5rem;
+  }
+
+  .mockup-bars {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .mockup-bar {
+    height: 8px;
+    background-color: var(--color-border);
+    border-radius: 4px;
+  }
+
+  .mockup-bar--60 { width: 60%; }
+  .mockup-bar--80 { width: 80%; }
+  .mockup-bar--100 { width: 100%; }
+  .mockup-bar--brand {
+    background: var(--gradient-brand);
+    width: 90%;
+  }
+
+  /* Chat elements */
+  .chat-bubble {
+    padding: 0.5rem 0.75rem;
+    border-radius: var(--radius-sm);
+    font-size: var(--fs-xs);
+    margin-bottom: 0.5rem;
+    max-width: 85%;
+    line-height: 1.4;
+  }
+
+  .chat-bubble--bot {
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--color-border);
+    color: var(--color-text-primary);
+    border-bottom-left-radius: 2px;
+  }
+
+  .chat-bubble--user {
+    background-color: var(--color-accent);
+    color: #ffffff;
+    margin-left: auto;
+    border-bottom-right-radius: 2px;
+  }
+
+  /* Breakpoints */
+  @media (min-width: 768px) {
+    .hero__ctas {
+      flex-direction: row;
+      align-items: center;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .hero {
+      padding-top: calc(var(--space-xl) + 1rem);
+      padding-bottom: var(--space-xl);
+    }
+
+    .hero__container {
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: var(--space-xl);
+    }
+  }
+}

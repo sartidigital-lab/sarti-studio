@@ -1,0 +1,88 @@
+/* sarti-studio/css/components/animations.css */
+
+@layer components {
+  /* Animações baseadas em IntersectionObserver */
+  [data-reveal] {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity var(--transition-slow), transform var(--transition-slow);
+  }
+
+  [data-reveal="left"] {
+    transform: translateX(-30px);
+  }
+
+  [data-reveal="right"] {
+    transform: translateX(30px);
+  }
+
+  [data-reveal="zoom"] {
+    transform: scale(0.95);
+  }
+
+  [data-reveal].is-visible {
+    opacity: 1;
+    transform: translate(0) scale(1);
+  }
+
+  /* Delay de animação stagger em cascata */
+  [data-reveal-delay="100"] { transition-delay: 100ms; }
+  [data-reveal-delay="200"] { transition-delay: 200ms; }
+  [data-reveal-delay="300"] { transition-delay: 300ms; }
+  [data-reveal-delay="400"] { transition-delay: 400ms; }
+  [data-reveal-delay="500"] { transition-delay: 500ms; }
+
+  /* Animação de flutuação sutil de elementos gráficos */
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+
+  .animate-float-delayed {
+    animation: float 6s ease-in-out 3s infinite;
+  }
+
+  @keyframes float {
+    0%, 100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-12px);
+    }
+  }
+
+  /* Animação de rotação contínua e suave para fundos decorativos */
+  .animate-spin-slow {
+    animation: spin 30s linear infinite;
+  }
+
+  @keyframes spin {
+    from {
+      transform: rotate(0deg);
+    }
+    to {
+      transform: rotate(360deg);
+    }
+  }
+
+  /* Orbs decorativos de neon (Glow blobs) */
+  .glow-orb {
+    position: absolute;
+    border-radius: var(--radius-full);
+    filter: blur(100px);
+    opacity: 0.15;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  .glow-orb--primary {
+    background-color: var(--color-primary);
+    width: clamp(200px, 40vw, 400px);
+    height: clamp(200px, 40vw, 400px);
+  }
+
+  .glow-orb--secondary {
+    background-color: var(--color-secondary);
+    width: clamp(200px, 40vw, 400px);
+    height: clamp(200px, 40vw, 400px);
+  }
+}

@@ -1,0 +1,54 @@
+/* sarti-studio/css/sections/faq.css */
+
+@layer sections {
+  .faq {
+    background-color: var(--color-bg-secondary);
+    position: relative;
+    border-bottom: 1px solid var(--color-border);
+    overflow: hidden;
+  }
+
+  /* Glow decos */
+  .faq .glow-orb--primary {
+    top: 50%;
+    left: -20%;
+    transform: translateY(-50%);
+  }
+
+  .faq__header {
+    text-align: center;
+    max-width: 800px;
+    margin-inline: auto;
+    margin-bottom: var(--space-lg);
+    position: relative;
+    z-index: 2;
+  }
+
+  .faq__title {
+    margin-bottom: 1rem;
+  }
+
+  .faq__subtitle {
+    font-size: var(--fs-body);
+    color: var(--color-text-secondary);
+  }
+
+  .faq__accordion-container {
+    position: relative;
+    z-index: 2;
+    margin-bottom: var(--space-md);
+  }
+
+  .faq__cta {
+    text-align: center;
+    position: relative;
+    z-index: 2;
+    margin-top: var(--space-md);
+  }
+
+  .faq__cta-text {
+    font-size: var(--fs-small);
+    color: var(--color-text-secondary);
+    margin-bottom: 1rem;
+  }
+}

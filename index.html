@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Economize tempo e acelere suas vendas. Desenvolvemos aplicativos sob medida, automações inteligentes de processos e agentes de IA para pequenos negócios que querem crescer.">
+  <meta name="robots" content="index, follow">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://sartistudio.com.br/">
+  <meta property="og:title" content="Sarti Studio | Automações, Aplicativos e Agentes de IA para Pequenos Negócios">
+  <meta property="og:description" content="Economize tempo e acelere suas vendas. Desenvolvemos aplicativos sob medida, automações de processos e agentes de IA sob medida.">
+  <meta property="og:image" content="https://sartistudio.com.br/assets/images/og-image.jpg">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://sartistudio.com.br/">
+  <meta property="twitter:title" content="Sarti Studio | Automações, Aplicativos e Agentes de IA para Pequenos Negócios">
+  <meta property="twitter:description" content="Economize tempo e acelere suas vendas. Desenvolvemos aplicativos sob medida, automações de processos e agentes de IA sob medida.">
+  <meta property="twitter:image" content="https://sartistudio.com.br/assets/images/og-image.jpg">
+
+  <title>Sarti Studio | Automações, Aplicativos e Agentes de IA para Pequenos Negócios</title>
+
+  <!-- Google Fonts - Inter + Space Grotesk -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
+  <!-- Estilos Orquestrados -->
+  <link rel="stylesheet" href="css/main.css">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+
+  <!-- Google Analytics (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+  <!-- End Google Analytics -->
+
+  <!-- Meta Pixel Code -->
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', 'XXXXXXXXXXXXXXX');
+  fbq('track', 'PageView');
+  </script>
+  <!-- End Meta Pixel Code -->
+
+  <!-- Structured Data JSON-LD (SEO) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Sarti Studio",
+      "image": "https://sartistudio.com.br/assets/images/logo.png",
+      "@id": "https://sartistudio.com.br/#localbusiness",
+      "url": "https://sartistudio.com.br/",
+      "telephone": "+5511999999999",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "São Paulo",
+        "addressRegion": "SP",
+        "addressCountry": "BR"
+      },
+      "description": "Desenvolvimento de Aplicativos, Automações e Agentes de IA para pequenos negócios que buscam escala e eficiência."
+    }
+  </script>
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Preciso de conhecimento técnico para usar as ferramentas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "De forma alguma. Nós entregamos tudo pronto, configurado e funcionando. Além disso, desenhamos soluções que você gerencia por interfaces extremamente simples ou até pelo próprio WhatsApp."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quanto tempo demora para uma solução ficar pronta?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Depende da complexidade, mas prezamos pela agilidade. Automações simples de fluxos costumam levar entre 7 e 15 dias. Aplicativos sob medida e sistemas integrados levam de 3 a 5 semanas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como funciona o investimento? É muito caro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Por trabalharmos com soluções sob medida, o investimento se adapta à complexidade do seu problema. Nosso foco é que a solução se pague nas primeiras semanas através do tempo economizado ou vendas extras. No diagnóstico gratuito, te passamos o valor exato sem compromisso."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Minha empresa é muito pequena. Isso realmente serve para mim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim, com certeza. Atendemos prestadores de serviços, comércios locais, clínicas, imobiliárias e e-commerces. Se você tem pelo menos um processo manual repetitivo ou perde vendas por demora no atendimento, a automação é para você."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O que é um Agente de IA na prática?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "É como um funcionário virtual treinado especificamente com as regras, serviços e tom de voz da sua empresa. Diferente dos chatbots tradicionais baseados em opções engessadas, a IA entende perguntas abertas em linguagem natural, tira dúvidas complexas, qualifica leads e agenda reuniões."
+          }
+        }
+      ]
+    }
+  </script>
+</head>
+<body>
+  <!-- Meta Pixel noscript -->
+  <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=XXXXXXXXXXXXXXX&ev=PageView&noscript=1"
+  /></noscript>
+  <!-- End Meta Pixel noscript -->
+
+  <!-- Header / Navigation -->
+  <header class="header">
+    <div class="header__container">
+      <div class="logo">
+        <span class="logo__icon"></span>
+        <span>Sarti Studio</span>
+      </div>
+      <a href="#" class="btn btn--secondary" data-whatsapp-cta data-tracking-label="header" data-whatsapp-message="Olá! Vi o site da Sarti Studio e gostaria de solicitar um diagnóstico de processos para a minha empresa.">
+        Diagnóstico Grátis
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="section hero" id="home">
+      <!-- Glow Orbs Decorativos -->
+      <div class="glow-orb glow-orb--primary" style="top: -10%; left: -10%;"></div>
+      <div class="glow-orb glow-orb--secondary" style="bottom: -10%; right: -10%;"></div>
+      
+      <div class="container hero__container">
+        <div class="hero__content" data-reveal="left">
+          <div class="hero__badge">
+            <span></span> Diagnóstico Gratuito Disponível
+          </div>
+          <h1 class="hero__title">
+            Sua empresa funcionando no <span class="text-gradient">piloto automático</span>.
+          </h1>
+          <p class="hero__description">
+            Desenvolvemos aplicativos, automações de processos e agentes de Inteligência Artificial sob medida para pequenos negócios que querem crescer sem inflar a equipe.
+          </p>
+          <div class="hero__ctas">
+            <a href="#" class="btn btn--primary" data-whatsapp-cta data-tracking-label="hero" data-whatsapp-message="Olá! Vi o site da Sarti Studio e quero entender como posso automatizar minha empresa para economizar tempo.">
+              🚀 Quero Automatizar meu Negócio
+            </a>
+          </div>
+          <div class="hero__footer-text">
+            <i data-lucide="clock" style="width: 16px; height: 16px; color: var(--color-primary);"></i>
+            <span>Diagnóstico gratuito de processos em menos de 15 minutos.</span>
+          </div>
+        </div>
+
+        <!-- UI Mockup Visual Premium -->
+        <div class="hero__graphic" data-reveal="right" data-reveal-delay="200">
+          <div class="hero__visual-container animate-float">
+            <!-- Mockup de Dashboard -->
+            <div class="hero__mockup-dashboard">
+              <div class="mockup-header">
+                <span class="mockup-dot"></span>
+                <span class="mockup-dot"></span>
+                <span class="mockup-dot"></span>
+                <span class="mockup-title"></span>
+              </div>
+              <div class="mockup-bars">
+                <div class="mockup-bar mockup-bar--brand"></div>
+                <div class="mockup-bar mockup-bar--80"></div>
+                <div class="mockup-bar mockup-bar--60"></div>
+                <div class="mockup-bar mockup-bar--100"></div>
+                <div class="mockup-bar mockup-bar--brand"></div>
+              </div>
+            </div>
+            <!-- Mockup de Chat IA -->
+            <div class="hero__mockup-chat animate-float-delayed">
+              <div class="mockup-header">
+                <span class="mockup-dot" style="background-color: var(--color-accent);"></span>
+                <span style="font-size: 10px; font-weight: 600; color: var(--color-text-secondary); margin-left: 0.25rem;">Assistente Sarti</span>
+              </div>
+              <div class="chat-bubble chat-bubble--bot">
+                Olá! Como posso ajudar sua empresa a economizar tempo hoje?
+              </div>
+              <div class="chat-bubble chat-bubble--user">
+                Quero automatizar meu fluxo de vendas no WhatsApp.
+              </div>
+              <div class="chat-bubble chat-bubble--bot" style="margin-bottom: 0;">
+                Excelente! Agendei um diagnóstico gratuito para você.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Problem Section (PAS Framework - Agitate) -->
+    <section class="section problem" id="problemas">
+      <div class="container">
+        <div class="problem__header" data-reveal>
+          <h2 class="problem__title">
+            Você sente que trabalha 12 horas por dia, mas sua empresa <span class="text-gradient">não sai do lugar</span>?
+          </h2>
+          <p class="problem__subtitle">
+            O pequeno empresário não sofre por falta de dedicação. Sofre por excesso de processos manuais e repetitivos.
+          </p>
+        </div>
+
+        <div class="problem__grid">
+          <!-- Card de Dor 1 -->
+          <div class="card card--pain" data-reveal data-reveal-delay="100">
+            <div class="card__icon">
+              <i data-lucide="clock-alert"></i>
+            </div>
+            <h3 class="card__title">Atendimento Lento</h3>
+            <p class="card__text">
+              Responder clientes no WhatsApp horas depois, perdendo vendas quentes para concorrentes que são mais rápidos e ágeis.
+            </p>
+          </div>
+
+          <!-- Card de Dor 2 -->
+          <div class="card card--pain" data-reveal data-reveal-delay="200">
+            <div class="card__icon">
+              <i data-lucide="copy-slash"></i>
+            </div>
+            <h3 class="card__title">Trabalho Manual</h3>
+            <p class="card__text">
+              Gastar manhãs inteiras copiando dados de uma planilha para a outra ou digitando notas fiscais manualmente no sistema.
+            </p>
+          </div>
+
+          <!-- Card de Dor 3 -->
+          <div class="card card--pain" data-reveal data-reveal-delay="300">
+            <div class="card__icon">
+              <i data-lucide="alert-triangle"></i>
+            </div>
+            <h3 class="card__title">Caos Organizacional</h3>
+            <p class="card__text">
+              Perder o controle de onde estão os pedidos, o que cada funcionário está fazendo e para onde foram os leads de vendas.
+            </p>
+          </div>
+        </div>
+
+        <div class="problem__footer" data-reveal>
+          <p class="problem__footer-text">
+            Centralizar tudo em suas costas impede seu negócio de escalar. A tecnologia certa pode fazer esse trabalho pesado por você.
+          </p>
+          <a href="#" class="btn btn--secondary" data-whatsapp-cta data-tracking-label="problem_footer" data-whatsapp-message="Olá! Quero conversar sobre como eliminar o trabalho manual repetitivo no meu negócio.">
+            Entender como me livrar das tarefas manuais &rarr;
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Solutions Section -->
+    <section class="section solutions" id="solucoes">
+      <!-- Glow Orbs Decorativos -->
+      <div class="glow-orb glow-orb--primary"></div>
+      <div class="glow-orb glow-orb--secondary"></div>
+
+      <div class="container">
+        <div class="solutions__header" data-reveal>
+          <h2 class="solutions__title">
+            Tecnologia inteligente que trabalha para o <span class="text-gradient">seu faturamento</span>
+          </h2>
+          <p class="solutions__subtitle">
+            Não vendemos código. Entregamos tempo livre e eficiência para a sua operação.
+          </p>
+        </div>
+
+        <div class="solutions__grid">
+          <!-- Solução 1: Automações -->
+          <div class="card card--solution" data-reveal data-reveal-delay="100">
+            <div class="card__icon">
+              <i data-lucide="zap"></i>
+            </div>
+            <h3 class="card__title">Automações Inteligentes</h3>
+            <p class="card__text">
+              Integramos suas planilhas, sistemas, meios de pagamento e WhatsApp para que a informação flua sozinha, sem erros humanos.
+            </p>
+            <ul class="card__features">
+              <li class="card__feature-item">
+                <i data-lucide="check-circle"></i>
+                <span>Emissão automática de notas fiscais</span>
+              </li>
+              <li class="card__feature-item">
+                <i data-lucide="check-circle"></i>
+                <span>Alertas e relatórios de vendas no celular</span>
+              </li>
+              <li class="card__feature-item">
+                <i data-lucide="check-circle"></i>
+                <span>Sincronização instantânea de dados</span>
+              </li>
+            </ul>
+            <a href="#" class="btn btn--primary" data-whatsapp-cta data-tracking-label="solution_automation" data-whatsapp-message="Olá! Tenho interesse nas Automações Inteligentes para integrar meus sistemas e planilhas.">
+              Quero Automatizar Processos
+            </a>
+          </div>
+
+          <!-- Solução 2: Aplicativos -->
+          <div class="card card--solution" data-reveal data-reveal-delay="200">
+            <div class="card__icon">
+              <i data-lucide="smartphone"></i>
+            </div>
+            <h3 class="card__title">Aplicativos e Sistemas Web</h3>
+            <p class="card__text">
+              Desenvolvemos painéis administrativos, controle de estoque e ferramentas internas sob medida para o fluxo real do seu negócio.
+            </p>
+            <ul class="card__features">
+              <li class="card__feature-item">
+                <i data-lucide="check-circle"></i>
+                <span>Sistemas focados no seu fluxo de trabalho</span>
+              </li>
+              <li class="card__feature-item">
+                <i data-lucide="check-circle"></i>
+                <span>Interface simples e fácil de usar no dia a dia</span>
+              </li>
+              <li class="card__feature-item">
+                <i data-lucide="check-circle"></i>
+                <span>Sem excesso de funções que você não usa</span>
+              </li>
+            </ul>
+            <a href="#" class="btn btn--primary" data-whatsapp-cta data-tracking-label="solution_apps" data-whatsapp-message="Olá! Gostaria de fazer um orçamento de um aplicativo sob medida para a minha empresa.">
+              Solicitar App sob Medida
+            </a>
+          </div>
+
+          <!-- Solução 3: Agentes de IA -->
+          <div class="card card--solution" data-reveal data-reveal-delay="300">
+            <div class="card__icon">
+              <i data-lucide="bot"></i>
+            </div>
+            <h3 class="card__title">Agentes e Assistentes de IA</h3>
+            <p class="card__text">
+              Um assistente virtual inteligente treinado com as informações da sua empresa. Atende, qualifica e agenda no WhatsApp com naturalidade.
+            </p>
+            <ul class="card__features">
+              <li class="card__feature-item">
+                <i data-lucide="check-circle"></i>
+                <span>Atendimento ao cliente 24 horas por dia</span>
+              </li>
+              <li class="card__feature-item">
+                <i data-lucide="check-circle"></i>
+                <span>Qualificação de leads automática</span>
+              </li>
+              <li class="card__feature-item">
+                <i data-lucide="check-circle"></i>
+                <span>Agendamento de reuniões sem esforço</span>
+              </li>
+            </ul>
+            <a href="#" class="btn btn--primary" data-whatsapp-cta data-tracking-label="solution_ai" data-whatsapp-message="Olá! Quero saber mais sobre como um Agente de IA pode atender meus clientes no WhatsApp.">
+              Ver Agentes de IA
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ROI Calculator Section -->
+    <section class="section calculator" id="simulador">
+      <!-- Glow Orbs Decorativos -->
+      <div class="glow-orb glow-orb--secondary" style="top: -10%; left: -10%;"></div>
+      
+      <div class="container">
+        <div class="calculator__header" data-reveal>
+          <h2 class="calculator__title">
+            Quanto você pode economizar e lucrar com <span class="text-gradient">automação & IA</span>?
+          </h2>
+          <p class="calculator__subtitle">
+            Ajuste os controles abaixo com a realidade da sua empresa e veja a estimativa de retorno anual.
+          </p>
+        </div>
+
+        <div class="calculator__grid">
+          <!-- Painel de Sliders (Controle) -->
+          <div class="calculator__panel" data-reveal="left">
+            <!-- Slider 1 -->
+            <div class="calculator__group">
+              <div class="calculator__label-row">
+                <span class="calculator__label">Trabalho manual repetitivo por semana</span>
+                <span class="calculator__value-display" id="display-hours">15h</span>
+              </div>
+              <input type="range" id="input-hours" class="calculator__slider" min="1" max="40" value="15" aria-label="Horas gastas em trabalho manual por semana">
+              <p class="result-card__desc">Tempo digitando planilhas, copiando dados ou enviando mensagens manuais.</p>
+            </div>
+
+            <!-- Slider 2 -->
+            <div class="calculator__group">
+              <div class="calculator__label-row">
+                <span class="calculator__label">Custo estimado da hora de trabalho</span>
+                <span class="calculator__value-display" id="display-cost">R$ 40</span>
+              </div>
+              <input type="range" id="input-cost" class="calculator__slider" min="15" max="150" value="40" step="5" aria-label="Custo estimado da hora de trabalho">
+              <p class="result-card__desc">O valor médio da hora do funcionário ou do próprio dono que faz as tarefas.</p>
+            </div>
+
+            <!-- Slider 3 -->
+            <div class="calculator__group">
+              <div class="calculator__label-row">
+                <span class="calculator__label">Clientes/vendas perdidos por demora no retorno</span>
+                <span class="calculator__value-display" id="display-leads">20</span>
+              </div>
+              <input type="range" id="input-leads" class="calculator__slider" min="0" max="100" value="20" aria-label="Clientes ou leads perdidos por mês devido à lentidão no atendimento">
+              <p class="result-card__desc">Contatos que desistem de comprar por não receberem respostas rápidas.</p>
+            </div>
+          </div>
+
+          <!-- Painel de Resultados -->
+          <div class="calculator__results" data-reveal="right">
+            <!-- Tempo Salvo -->
+            <div class="result-card">
+              <span class="result-card__label">Tempo Livre Recuperado</span>
+              <div class="result-card__value result-card__value--primary" id="roi-hours-saved">623h</div>
+              <p class="result-card__desc">Horas que você e sua equipe deixam de desperdiçar com trabalho manual por ano.</p>
+            </div>
+
+            <!-- Faturamento Recuperado (Featured) -->
+            <div class="result-card result-card--featured">
+              <span class="result-card__label">Potencial de Faturamento Recuperado</span>
+              <div class="result-card__value result-card__value--green" id="roi-sales-recovered">R$ 10.800</div>
+              <p class="result-card__desc">Faturamento extra anual ao responder e qualificar contatos instantaneamente com IA.</p>
+            </div>
+
+            <!-- Retorno Financeiro Direto -->
+            <div class="result-card">
+              <span class="result-card__label">Economia Operacional Estimada</span>
+              <div class="result-card__value" id="roi-finance-saved">R$ 24.960</div>
+              <p class="result-card__desc">Custo de horas de trabalho repetitivo salvas por ano com a automatização de processos.</p>
+            </div>
+
+            <!-- CTA Dinâmico -->
+            <a href="#" class="btn btn--whatsapp" id="roi-whatsapp-cta" data-whatsapp-cta data-tracking-label="roi_calculator" data-whatsapp-message="Olá! Fiz a simulação de ROI no site da Sarti Studio. Minha empresa gasta cerca de 15h por semana em tarefas manuais e perde 20 clientes por mês por lentidão. Quero automatizar.">
+              🚀 Quero Economizar R$ 24.960 / ano
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Differentials Section -->
+    <section class="section differentials" id="diferenciais">
+      <div class="container">
+        <div class="differentials__header" data-reveal>
+          <h2 class="differentials__title">
+            Por que pequenos negócios escolhem a <span class="text-gradient">Sarti Studio</span>?
+          </h2>
+        </div>
+
+        <div class="differentials__grid">
+          <!-- Diferencial 1 -->
+          <div class="differential-item" data-reveal data-reveal-delay="100">
+            <div class="differential-item__icon">
+              <i data-lucide="target"></i>
+            </div>
+            <div class="differential-item__content">
+              <h3 class="differential-item__title">Foco em Pequenos Negócios</h3>
+              <p class="differential-item__text">
+                Não oferecemos softwares corporativos complexos e gigantes. Criamos soluções enxutas, rápidas de implementar e que cabem no seu bolso.
+              </p>
+            </div>
+          </div>
+
+          <!-- Diferencial 2 -->
+          <div class="differential-item" data-reveal data-reveal-delay="200">
+            <div class="differential-item__icon">
+              <i data-lucide="code-xml"></i>
+            </div>
+            <div class="differential-item__content">
+              <h3 class="differential-item__title">Zero Complicação Técnica</h3>
+              <p class="differential-item__text">
+                Nós cuidamos de tudo: desde o código, servidores, hospedagem, integrações até a manutenção contínua. Sua única preocupação será usar os resultados.
+              </p>
+            </div>
+          </div>
+
+          <!-- Diferencial 3 -->
+          <div class="differential-item" data-reveal data-reveal-delay="300">
+            <div class="differential-item__icon">
+              <i data-lucide="messages-square"></i>
+            </div>
+            <div class="differential-item__content">
+              <h3 class="differential-item__title">Comunicação Direta</h3>
+              <p class="differential-item__text">
+                Esqueça a burocracia de grandes agências de tecnologia. Você fala diretamente com quem está desenvolvendo seu projeto, sem intermediários.
+              </p>
+            </div>
+          </div>
+
+          <!-- Diferencial 4 -->
+          <div class="differential-item" data-reveal data-reveal-delay="400">
+            <div class="differential-item__icon">
+              <i data-lucide="clipboard-check"></i>
+            </div>
+            <div class="differential-item__content">
+              <h3 class="differential-item__title">Diagnóstico de Processos Grátis</h3>
+              <p class="differential-item__text">
+                Não cobramos para desenhar sua solução inicial. Analisamos seus gargalos de graça e mostramos onde você pode economizar mais tempo.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section faq" id="faq">
+      <!-- Glow Orbs Decorativos -->
+      <div class="glow-orb glow-orb--primary"></div>
+
+      <div class="container">
+        <div class="faq__header" data-reveal>
+          <h2 class="faq__title">Perguntas <span class="text-gradient">Frequentes</span></h2>
+          <p class="faq__subtitle">Tire suas dúvidas sobre como funciona o nosso desenvolvimento.</p>
+        </div>
+
+        <div class="faq__accordion-container" data-reveal>
+          <div class="accordion">
+            <!-- Pergunta 1 -->
+            <details name="faq">
+              <summary>Preciso de conhecimento técnico para usar as ferramentas?</summary>
+              <div class="accordion__content">
+                <p>De forma alguma. Nós entregamos tudo pronto, configurado e funcionando. Além disso, desenhamos soluções que você gerencia por interfaces extremamente simples ou até pelo próprio WhatsApp.</p>
+              </div>
+            </details>
+
+            <!-- Pergunta 2 -->
+            <details name="faq">
+              <summary>Quanto tempo demora para uma solução ficar pronta?</summary>
+              <div class="accordion__content">
+                <p>Depende da complexidade, mas prezamos pela agilidade. Automações simples de fluxos costumam levar entre 7 e 15 dias. Aplicativos sob medida e sistemas integrados levam de 3 a 5 semanas.</p>
+              </div>
+            </details>
+
+            <!-- Pergunta 3 -->
+            <details name="faq">
+              <summary>Como funciona o investimento? É muito caro?</summary>
+              <div class="accordion__content">
+                <p>Por trabalharmos com soluções sob medida, o investimento se adapta à complexidade do seu problema. Nosso foco é que a solução se pague nas primeiras semanas através do tempo economizado ou vendas extras. No diagnóstico gratuito, te passamos o valor exato sem compromisso.</p>
+              </div>
+            </details>
+
+            <!-- Pergunta 4 -->
+            <details name="faq">
+              <summary>Minha empresa é muito pequena. Isso realmente serve para mim?</summary>
+              <div class="accordion__content">
+                <p>Sim, com certeza. Atendemos prestadores de serviços, comércios locais, clínicas, imobiliárias e e-commerces. Se você tem pelo menos um processo manual repetitivo ou perde vendas por demora no atendimento, a automação é para você.</p>
+              </div>
+            </details>
+
+            <!-- Pergunta 5 -->
+            <details name="faq">
+              <summary>O que é um Agente de IA na prática?</summary>
+              <div class="accordion__content">
+                <p>É como um funcionário virtual treinado especificamente com as regras, serviços e tom de voz da sua empresa. Diferente dos chatbots tradicionais baseados em opções engessadas (como "digite 1, digite 2"), a IA entende perguntas abertas em linguagem natural, tira dúvidas complexas, qualifica leads e direciona apenas os casos críticos para a sua equipe humana.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+
+        <div class="faq__cta" data-reveal>
+          <p class="faq__cta-text">Ainda tem alguma dúvida específica?</p>
+          <a href="#" class="btn btn--secondary" data-whatsapp-cta data-tracking-label="faq" data-whatsapp-message="Olá! Tenho uma dúvida sobre os serviços da Sarti Studio.">
+            Falar Conosco no WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer / Final CTA -->
+    <footer class="footer" id="contato">
+      <div class="glow-orb glow-orb--secondary" style="top: 20%; right: -10%;"></div>
+
+      <div class="container">
+        <div class="footer__cta-box" data-reveal="zoom">
+          <div class="footer__cta-urgency">
+            <span></span> Vagas Limitadas
+          </div>
+          <h2 class="footer__cta-title">
+            Chegou a hora de tirar a sobrecarga das suas costas e <span class="text-gradient">profissionalizar seu negócio</span>.
+          </h2>
+          <p style="max-width: 700px; margin-inline: auto; margin-bottom: 2rem;">
+            Agende um diagnóstico gratuito de 15 minutos pelo WhatsApp. Vamos analisar o seu negócio e encontrar onde você está perdendo mais tempo e dinheiro.
+          </p>
+          <a href="#" class="btn btn--whatsapp btn-lg" data-whatsapp-cta data-tracking-label="footer" data-whatsapp-message="Olá! Vim pelo site e gostaria de agendar meu diagnóstico gratuito de processos.">
+            <!-- Ícone inline do WhatsApp para máxima compatibilidade e aparência premium -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+              <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.513 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.002-3.973-.502-5.73-1.45L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.37 9.864-9.799.002-2.63-1.023-5.101-2.885-6.968C16.592 1.97 14.122.95 11.497.95c-5.442 0-9.866 4.372-9.87 9.802 0 1.714.463 3.39 1.337 4.875L1.825 21.9l6.417-1.686zM17.47 14.9c-.322-.16-1.89-.937-2.185-1.043-.294-.107-.507-.16-.721.16-.214.32-.83.1.043-1.017 1.23-.213.16-.427.32-.744.16-.319-.16-1.29-.477-2.457-1.516-.908-.81-1.52-1.81-1.7-2.13-.179-.32-.019-.492.14-.65.144-.143.32-.373.48-.56.16-.188.214-.32.32-.533.107-.213.054-.4-.027-.56-.08-.16-.72-1.734-.987-2.378-.26-.625-.526-.54-.72-.55-.188-.01-.402-.013-.615-.013-.213 0-.56.08-.853.4-.294.32-1.12 1.1-1.12 2.68 0 1.58 1.147 3.11 1.307 3.32.16.213 2.257 3.46 5.47 4.845.763.328 1.36.525 1.823.673.77.244 1.47.21 2.022.128.615-.093 1.89-.77 2.157-1.478.266-.7 2.66-1.48 2.66-2.155 0-.08-.054-.15-.178-.215z"/>
+            </svg>
+            Quero Conversar no WhatsApp
+          </a>
+        </div>
+
+        <div class="footer__bottom">
+          <div class="footer__logo">
+            <span class="logo__icon"></span>
+            <span>Sarti Studio</span>
+          </div>
+          <p class="footer__copyright">
+            Sarti Studio &copy; 2026. Todos os direitos reservados.
+          </p>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Botão Flutuante do WhatsApp -->
+  <a href="#" class="btn--whatsapp-floating" aria-label="Fale conosco pelo WhatsApp" data-whatsapp-cta data-tracking-label="floating" data-whatsapp-message="Olá! Vim pelo site e gostaria de tirar algumas dúvidas.">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+      <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.513 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.002-3.973-.502-5.73-1.45L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.37 9.864-9.799.002-2.63-1.023-5.101-2.885-6.968C16.592 1.97 14.122.95 11.497.95c-5.442 0-9.866 4.372-9.87 9.802 0 1.714.463 3.39 1.337 4.875L1.825 21.9l6.417-1.686zM17.47 14.9c-.322-.16-1.89-.937-2.185-1.043-.294-.107-.507-.16-.721.16-.214.32-.83.1.043-1.017 1.23-.213.16-.427.32-.744.16-.319-.16-1.29-.477-2.457-1.516-.908-.81-1.52-1.81-1.7-2.13-.179-.32-.019-.492.14-.65.144-.143.32-.373.48-.56.16-.188.214-.32.32-.533.107-.213.054-.4-.027-.56-.08-.16-.72-1.734-.987-2.378-.26-.625-.526-.54-.72-.55-.188-.01-.402-.013-.615-.013-.213 0-.56.08-.853.4-.294.32-1.12 1.1-1.12 2.68 0 1.58 1.147 3.11 1.307 3.32.16.213 2.257 3.46 5.47 4.845.763.328 1.36.525 1.823.673.77.244 1.47.21 2.022.128.615-.093 1.89-.77 2.157-1.478.266-.7 2.66-1.48 2.66-2.155 0-.08-.054-.15-.178-.215z"/>
+    </svg>
+  </a>
+
+  <!-- CDN de Lucide Icons -->
+  <script src="https://unpkg.com/lucide@0.400.0"></script>
+  <script>
+    // Inicializa os ícones do Lucide
+    lucide.createIcons();
+  </script>
+
+  <!-- Script Principal -->
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+/* sarti-studio/css/main.css */
+
+/* Define a ordem das camadas do CSS Cascade Layers */
+@layer reset, tokens, base, components, sections, utilities;
+
+/* Importa as folhas de estilo estruturadas */
+@import 'tokens.css';
+@import 'reset.css';
+@import 'base.css';
+
+/* Componentes */
+@import 'components/buttons.css';
+@import 'components/cards.css';
+@import 'components/accordion.css';
+@import 'components/animations.css';
+
+/* Seções */
+@import 'sections/hero.css';
+@import 'sections/problem.css';
+@import 'sections/solutions.css';
+@import 'sections/calculator.css';
+@import 'sections/differentials.css';
+@import 'sections/faq.css';
+@import 'sections/footer.css';
