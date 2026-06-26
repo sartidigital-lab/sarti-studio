@@ -2,7 +2,7 @@
 
 document.addEventListener('DOMContentLoaded', () => {
   // CONFIGURAÇÃO CENTRAL: Insira aqui o número do WhatsApp da Sarti Studio (apenas números, com DDD e DDI)
-  const WHATSAPP_NUMBER = '5511999999999'; // Exemplo: 55 + 11 + 999999999
+  const WHATSAPP_NUMBER = '5527995145536'; // Exemplo: 55 + 11 + 999999999
 
   // 1. Configuração Dinâmica de Links do WhatsApp
   setupWhatsAppLinks(WHATSAPP_NUMBER);
